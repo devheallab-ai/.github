@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320">
+  <defs>
+    <linearGradient id="dhGrad" x1="8%" y1="95%" x2="92%" y2="5%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#031E40"/>
+      <stop offset="28%" stop-color="#00366D"/>
+      <stop offset="56%" stop-color="#005FC5"/>
+      <stop offset="82%" stop-color="#0089EC"/>
+      <stop offset="100%" stop-color="#00A5FF"/>
+    </linearGradient>
+    <linearGradient id="ghBand1" x1="1120" y1="320" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#031E40"/>
+      <stop offset="55%" stop-color="#00366D"/>
+      <stop offset="100%" stop-color="#005FC5"/>
+    </linearGradient>
+    <linearGradient id="ghBand2" x1="1190" y1="320" x2="1280" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0089EC"/>
+      <stop offset="100%" stop-color="#00A5FF"/>
+    </linearGradient>
+    <clipPath id="ghClip"><rect width="1280" height="320" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#ghClip)">
+    <rect width="1280" height="320" fill="#FFFFFF"/>
+    <path d="M 1135,-20 C 1220,75 1230,235 1110,340 L 1300,340 L 1300,-20 Z" fill="url(#ghBand1)" opacity="0.68"/>
+    <path d="M 1215,-20 C 1272,95 1256,225 1175,340 L 1300,340 L 1300,-20 Z" fill="url(#ghBand2)" opacity="0.92"/>
+  </g>
+  <path d="M 0.00,76.00 A 76.00,76.00 0 0 1 76.00,0.00 L 460.00,0.00 L 460.00,405.00 C 460.00,565.00 345.00,645.00 165.00,645.00 C 98.00,645.00 42.00,637.00 0.00,624.00 Z M 0.00,700.00 C 44.00,713.00 102.00,721.00 172.00,721.00 C 365.00,721.00 478.00,642.00 520.00,506.00 C 540.00,452.00 576.00,432.00 618.00,432.00 C 694.00,432.00 740.00,502.00 740.00,632.00 L 740.00,940.40 C 661.72,978.87 567.56,1000.00 460.00,1000.00 L 76.00,1000.00 A 76.00,76.00 0 0 1 0.00,924.00 Z M 532.00,3.30 C 824.14,30.74 1000.00,226.77 1000.00,500.00 C 1000.00,669.12 932.62,808.67 812.00,896.96 L 812.00,632.00 C 812.00,454.00 738.00,358.00 622.00,358.00 C 586.00,358.00 556.00,367.00 532.00,384.00 L 532.00,3.30 Z" fill="url(#dhGrad)" transform="translate(96,100) scale(0.12)"/>
+  <text x="238" y="172" font-family="'Noto Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="35" letter-spacing="-0.5">
+    <tspan font-weight="700" fill="#031E40">DevHeal</tspan><tspan font-weight="400" fill="#031E40"> Labs AI</tspan>
+  </text>
+  <line x1="556" y1="108" x2="556" y2="212" stroke="#0089EC" stroke-width="2" opacity="0.55"/>
+  <text x="594" y="156" font-family="'Noto Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="31" font-weight="700" letter-spacing="1.4" fill="#031E40">AUTONOMOUS BY DESIGN</text>
+  <text x="596" y="194" font-family="'Noto Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="500" letter-spacing="4.4" fill="#005FC5">PEOPLE + AI + POSSIBILITIES</text>
+</svg>
